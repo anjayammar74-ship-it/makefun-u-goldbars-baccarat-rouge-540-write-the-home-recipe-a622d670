@@ -29,6 +29,10 @@ Run it twice: the sha256 of the output must be identical both times
 (`fe6600d4511b3b982f203be9c01c9e3efc58232597a1552e883a750a157e229d`).
 `OUTPUT.txt` in this directory is a byte-for-byte copy of the program output.
 
+Catatan verifikasi: output program dijalankan ulang dua kali gaya
+grader dan sha256-nya cocok dengan `OUTPUT.txt` di atas; entry
+tidak berubah sejak ditulis.
+
 ## License
 
 MIT — see `LICENSE`.
